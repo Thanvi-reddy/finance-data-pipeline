@@ -668938,3 +668938,43 @@ See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace 
 2026-11-20 20:58:48,775 | INFO | Summary saved to data/earliest_dates_summary.csv
 2026-11-20 20:58:48,776 | INFO | Latest snapshot summary saved to data/latest.json (99 tickers)
 2026-11-20 20:58:48,840 | INFO | Recent-days summary saved to data/recent.json (99 tickers)
+2026-12-09 14:32:31,228 | INFO | [64/99] XOM: Updated | +12 new rows
+2026-12-09 14:32:31,257 | INFO | [65/99] PSX: Updated | +12 new rows
+2026-12-09 14:32:31,822 | INFO | [66/99] UPS: Updated | +12 new rows
+2026-12-09 14:32:31,878 | INFO | [67/99] OXY: Updated | +12 new rows
+2026-12-09 14:32:32,122 | INFO | [68/99] GE: Updated | +12 new rows
+2026-12-09 14:32:32,139 | INFO | [69/99] BA: Updated | +12 new rows
+2026-12-09 14:32:32,144 | INFO | [70/99] CAT: Updated | +12 new rows
+2026-12-09 14:32:32,145 | INFO | [71/99] HON: Updated | +12 new rows
+2026-12-09 14:32:32,174 | INFO | [72/99] RTX: Updated | +12 new rows
+2026-12-09 14:32:32,229 | INFO | [73/99] LMT: Updated | +12 new rows
+2026-12-09 14:32:32,408 | INFO | [74/99] DE: Updated | +12 new rows
+2026-12-09 14:32:32,497 | INFO | [75/99] TMUS: Updated | +12 new rows
+2026-12-09 14:32:32,541 | INFO | [76/99] MMM: Updated | +12 new rows
+2026-12-09 14:32:32,798 | INFO | [77/99] NFLX: Updated | +12 new rows
+2026-12-09 14:32:32,815 | INFO | [78/99] SNAP: Updated | +12 new rows
+2026-12-09 14:32:32,878 | INFO | [79/99] VZ: Updated | +12 new rows
+2026-12-09 14:32:32,895 | INFO | [80/99] UNP: Updated | +12 new rows
+2026-12-09 14:32:32,905 | INFO | [81/99] CMCSA: Updated | +12 new rows
+2026-12-09 14:32:32,911 | INFO | [82/99] T: Updated | +12 new rows
+2026-12-09 14:32:33,220 | INFO | [83/99] NEE: Updated | +12 new rows
+2026-12-09 14:32:33,245 | INFO | [84/99] AMT: Updated | +12 new rows
+2026-12-09 14:32:33,253 | INFO | [85/99] DUK: Updated | +12 new rows
+2026-12-09 14:32:33,469 | INFO | [86/99] O: Updated | +12 new rows
+2026-12-09 14:32:33,474 | INFO | [87/99] QQQ: Updated | +12 new rows
+2026-12-09 14:32:33,480 | INFO | [88/99] PLD: Updated | +12 new rows
+2026-12-09 14:32:33,487 | INFO | [89/99] SO: Updated | +12 new rows
+2026-12-09 14:32:33,511 | INFO | [90/99] SPY: Updated | +12 new rows
+2026-12-09 14:32:33,761 | INFO | [91/99] DIA: Updated | +12 new rows
+2026-12-09 14:32:33,809 | INFO | [92/99] PLTR: Updated | +12 new rows
+2026-12-09 14:32:33,822 | INFO | [93/99] RIVN: Updated | +12 new rows
+2026-12-09 14:32:33,828 | INFO | [94/99] SNOW: Updated | +12 new rows
+2026-12-09 14:32:33,839 | INFO | [95/99] COIN: Updated | +12 new rows
+2026-12-09 14:32:33,847 | INFO | [96/99] VTI: Updated | +12 new rows
+2026-12-09 14:32:33,856 | INFO | [97/99] IWM: Updated | +12 new rows
+2026-12-09 14:32:33,862 | INFO | [98/99] TSLA: Updated | +12 new rows
+2026-12-09 14:32:34,010 | INFO | [99/99] SHOP: Updated | +12 new rows
+2026-12-09 14:32:34,011 | INFO | Pipeline complete — 99 success | 0 failed | 0 total duplicates removed
+2026-12-09 14:32:34,013 | INFO | Summary saved to data/earliest_dates_summary.csv
+2026-12-09 14:32:34,014 | INFO | Latest snapshot summary saved to data/latest.json (99 tickers)
+2026-12-09 14:32:34,054 | INFO | Recent-days summary saved to data/recent.json (99 tickers)
