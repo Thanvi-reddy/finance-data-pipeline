@@ -1519924,3 +1519924,109 @@
 2026-12-14 18:23:49,734 | INFO | Summary saved to data/earliest_dates_summary.csv
 2026-12-14 18:23:49,735 | INFO | Latest snapshot summary saved to data/latest.json (99 tickers)
 2026-12-14 18:23:49,787 | INFO | Recent-days summary saved to data/recent.json (99 tickers)
+2026-12-14 18:24:41,451 | INFO | Pipeline started — 99 tickers (parallel, 8 workers)
+2026-12-14 18:24:41,492 | INFO | Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2026-12-14 18:24:41,493 | INFO | Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2026-12-14 18:24:41,896 | INFO | [1/99] AMZN: Already up to date
+2026-12-14 18:24:41,911 | INFO | [2/99] GOOGL: Already up to date
+2026-12-14 18:24:41,944 | INFO | [3/99] ORCL: Already up to date
+2026-12-14 18:24:41,949 | INFO | [4/99] ADBE: Already up to date
+2026-12-14 18:24:41,954 | INFO | [5/99] NVDA: Already up to date
+2026-12-14 18:24:41,968 | INFO | [6/99] MSFT: Already up to date
+2026-12-14 18:24:42,022 | INFO | [7/99] AAPL: Already up to date
+2026-12-14 18:24:42,139 | INFO | [8/99] CRM: Already up to date
+2026-12-14 18:24:42,155 | INFO | [9/99] CSCO: Already up to date
+2026-12-14 18:24:42,178 | INFO | [10/99] AMD: Already up to date
+2026-12-14 18:24:42,201 | INFO | [11/99] INTC: Already up to date
+2026-12-14 18:24:42,234 | INFO | [12/99] IBM: Already up to date
+2026-12-14 18:24:42,252 | INFO | [13/99] TXN: Already up to date
+2026-12-14 18:24:42,290 | INFO | [14/99] QCOM: Already up to date
+2026-12-14 18:24:42,368 | INFO | [15/99] META: Already up to date
+2026-12-14 18:24:42,397 | INFO | [16/99] GS: Already up to date
+2026-12-14 18:24:42,422 | INFO | [17/99] BAC: Already up to date
+2026-12-14 18:24:42,436 | INFO | [18/99] JPM: Already up to date
+2026-12-14 18:24:42,449 | INFO | [19/99] MS: Already up to date
+2026-12-14 18:24:42,463 | INFO | [20/99] WFC: Already up to date
+2026-12-14 18:24:42,498 | INFO | [21/99] C: Already up to date
+2026-12-14 18:24:42,514 | INFO | [22/99] BLK: Already up to date
+2026-12-14 18:24:42,607 | INFO | [23/99] SCHW: Already up to date
+2026-12-14 18:24:42,639 | INFO | [24/99] MA: Already up to date
+2026-12-14 18:24:42,654 | INFO | [25/99] V: Already up to date
+2026-12-14 18:24:42,669 | INFO | [26/99] BRK-B: Already up to date
+2026-12-14 18:24:42,718 | INFO | [27/99] UNH: Already up to date
+2026-12-14 18:24:42,746 | INFO | [28/99] AXP: Already up to date
+2026-12-14 18:24:42,748 | INFO | [29/99] JNJ: Already up to date
+2026-12-14 18:24:42,764 | INFO | [30/99] PFE: Already up to date
+2026-12-14 18:24:42,857 | INFO | [31/99] ABBV: Already up to date
+2026-12-14 18:24:42,908 | INFO | [32/99] LLY: Already up to date
+2026-12-14 18:24:42,922 | INFO | [33/99] MRK: Already up to date
+2026-12-14 18:24:42,960 | INFO | [34/99] TMO: Already up to date
+2026-12-14 18:24:42,983 | INFO | [35/99] AMGN: Already up to date
+2026-12-14 18:24:43,007 | INFO | [36/99] ABT: Already up to date
+2026-12-14 18:24:43,016 | INFO | [37/99] GILD: Already up to date
+2026-12-14 18:24:43,064 | INFO | [38/99] BMY: Already up to date
+2026-12-14 18:24:43,079 | INFO | [39/99] CVS: Already up to date
+2026-12-14 18:24:43,187 | INFO | [40/99] PG: Already up to date
+2026-12-14 18:24:43,203 | INFO | [41/99] COST: Already up to date
+2026-12-14 18:24:43,239 | INFO | [42/99] KO: Already up to date
+2026-12-14 18:24:43,252 | INFO | [43/99] PEP: Already up to date
+2026-12-14 18:24:43,266 | INFO | [44/99] MDLZ: Already up to date
+2026-12-14 18:24:43,285 | INFO | [45/99] WMT: Already up to date
+2026-12-14 18:24:43,303 | INFO | [46/99] KMB: Already up to date
+2026-12-14 18:24:43,346 | INFO | [47/99] CL: Already up to date
+2026-12-14 18:24:43,447 | INFO | [48/99] MCD: Already up to date
+2026-12-14 18:24:43,462 | INFO | [49/99] HD: Already up to date
+2026-12-14 18:24:43,484 | INFO | [50/99] SBUX: Already up to date
+2026-12-14 18:24:43,501 | INFO | [51/99] LOW: Already up to date
+2026-12-14 18:24:43,525 | INFO | [52/99] NKE: Already up to date
+2026-12-14 18:24:43,556 | INFO | [53/99] BKNG: Already up to date
+2026-12-14 18:24:43,598 | INFO | [54/99] TGT: Already up to date
+2026-12-14 18:24:43,613 | INFO | [55/99] TJX: Already up to date
+2026-12-14 18:24:43,665 | INFO | [56/99] UBER: Already up to date
+2026-12-14 18:24:43,683 | INFO | [57/99] ABNB: Already up to date
+2026-12-14 18:24:43,754 | INFO | [58/99] F: Already up to date
+2026-12-14 18:24:43,806 | INFO | [59/99] SLB: Already up to date
+2026-12-14 18:24:43,820 | INFO | [60/99] CVX: Already up to date
+2026-12-14 18:24:43,834 | INFO | [61/99] DIS: Already up to date
+2026-12-14 18:24:43,853 | INFO | [62/99] XOM: Already up to date
+2026-12-14 18:24:43,875 | INFO | [63/99] PSX: Already up to date
+2026-12-14 18:24:43,891 | INFO | [64/99] COP: Already up to date
+2026-12-14 18:24:43,930 | INFO | [65/99] EOG: Already up to date
+2026-12-14 18:24:44,059 | INFO | [66/99] OXY: Already up to date
+2026-12-14 18:24:44,171 | INFO | [67/99] BA: Already up to date
+2026-12-14 18:24:44,188 | INFO | [68/99] HON: Already up to date
+2026-12-14 18:24:44,202 | INFO | [69/99] UPS: Already up to date
+2026-12-14 18:24:44,231 | INFO | [70/99] GE: Already up to date
+2026-12-14 18:24:44,248 | INFO | [71/99] LMT: Already up to date
+2026-12-14 18:24:44,248 | INFO | [72/99] RTX: Already up to date
+2026-12-14 18:24:44,265 | INFO | [73/99] CAT: Already up to date
+2026-12-14 18:24:44,332 | INFO | [74/99] DE: Already up to date
+2026-12-14 18:24:44,457 | INFO | [75/99] NFLX: Already up to date
+2026-12-14 18:24:44,472 | INFO | [76/99] TMUS: Already up to date
+2026-12-14 18:24:44,488 | INFO | [77/99] SNAP: Already up to date
+2026-12-14 18:24:44,503 | INFO | [78/99] T: Already up to date
+2026-12-14 18:24:44,519 | INFO | [79/99] VZ: Already up to date
+2026-12-14 18:24:44,544 | INFO | [80/99] UNP: Already up to date
+2026-12-14 18:24:44,550 | INFO | [81/99] MMM: Already up to date
+2026-12-14 18:24:44,653 | INFO | [82/99] CMCSA: Already up to date
+2026-12-14 18:24:44,756 | INFO | [83/99] DUK: Already up to date
+2026-12-14 18:24:44,777 | INFO | [84/99] NEE: Already up to date
+2026-12-14 18:24:44,785 | INFO | [85/99] O: Already up to date
+2026-12-14 18:24:44,800 | INFO | [86/99] AMT: Already up to date
+2026-12-14 18:24:44,830 | INFO | [87/99] SO: Already up to date
+2026-12-14 18:24:44,832 | INFO | [88/99] PLD: Already up to date
+2026-12-14 18:24:44,852 | INFO | [89/99] QQQ: Already up to date
+2026-12-14 18:24:44,869 | INFO | [90/99] SPY: Already up to date
+2026-12-14 18:24:45,004 | INFO | [91/99] PLTR: Already up to date
+2026-12-14 18:24:45,019 | INFO | [92/99] RIVN: Already up to date
+2026-12-14 18:24:45,033 | INFO | [93/99] TSLA: Already up to date
+2026-12-14 18:24:45,047 | INFO | [94/99] SNOW: Already up to date
+2026-12-14 18:24:45,063 | INFO | [95/99] COIN: Already up to date
+2026-12-14 18:24:45,078 | INFO | [96/99] IWM: Already up to date
+2026-12-14 18:24:45,090 | INFO | [97/99] VTI: Already up to date
+2026-12-14 18:24:45,103 | INFO | [98/99] DIA: Already up to date
+2026-12-14 18:24:45,214 | INFO | [99/99] SHOP: Already up to date
+2026-12-14 18:24:45,215 | INFO | Pipeline complete — 99 success | 0 failed | 0 total duplicates removed
+2026-12-14 18:24:45,217 | INFO | Summary saved to data/earliest_dates_summary.csv
+2026-12-14 18:24:45,218 | INFO | Latest snapshot summary saved to data/latest.json (99 tickers)
+2026-12-14 18:24:45,262 | INFO | Recent-days summary saved to data/recent.json (99 tickers)
