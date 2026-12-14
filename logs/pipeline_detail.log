@@ -709058,3 +709058,43 @@ See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace 
 2026-12-14 19:57:45,661 | INFO | Summary saved to data/earliest_dates_summary.csv
 2026-12-14 19:57:45,662 | INFO | Latest snapshot summary saved to data/latest.json (99 tickers)
 2026-12-14 19:57:45,713 | INFO | Recent-days summary saved to data/recent.json (99 tickers)
+2026-12-14 19:58:48,880 | INFO | [64/99] EOG: Already up to date
+2026-12-14 19:58:48,899 | INFO | [65/99] OXY: Already up to date
+2026-12-14 19:58:48,949 | INFO | [66/99] PSX: Already up to date
+2026-12-14 19:58:49,064 | INFO | [67/99] HON: Already up to date
+2026-12-14 19:58:49,096 | INFO | [68/99] CAT: Already up to date
+2026-12-14 19:58:49,099 | INFO | [69/99] UPS: Already up to date
+2026-12-14 19:58:49,132 | INFO | [70/99] BA: Already up to date
+2026-12-14 19:58:49,135 | INFO | [71/99] GE: Already up to date
+2026-12-14 19:58:49,311 | INFO | [72/99] LMT: Already up to date
+2026-12-14 19:58:49,347 | INFO | [73/99] DE: Already up to date
+2026-12-14 19:58:49,350 | INFO | [74/99] RTX: Already up to date
+2026-12-14 19:58:49,496 | INFO | [75/99] TMUS: Already up to date
+2026-12-14 19:58:49,511 | INFO | [76/99] VZ: Already up to date
+2026-12-14 19:58:49,543 | INFO | [77/99] T: Already up to date
+2026-12-14 19:58:49,545 | INFO | [78/99] MMM: Already up to date
+2026-12-14 19:58:49,562 | INFO | [79/99] UNP: Already up to date
+2026-12-14 19:58:49,610 | INFO | [80/99] NFLX: Already up to date
+2026-12-14 19:58:49,641 | INFO | [81/99] SNAP: Already up to date
+2026-12-14 19:58:49,845 | INFO | [82/99] AMT: Already up to date
+2026-12-14 19:58:49,847 | INFO | [83/99] CMCSA: Already up to date
+2026-12-14 19:58:49,884 | INFO | [84/99] PLD: Already up to date
+2026-12-14 19:58:49,909 | INFO | [85/99] O: Already up to date
+2026-12-14 19:58:49,944 | INFO | [86/99] SPY: Already up to date
+2026-12-14 19:58:49,947 | INFO | [87/99] SO: Already up to date
+2026-12-14 19:58:49,962 | INFO | [88/99] NEE: Already up to date
+2026-12-14 19:58:49,979 | INFO | [89/99] DUK: Already up to date
+2026-12-14 19:58:50,131 | INFO | [90/99] QQQ: Already up to date
+2026-12-14 19:58:50,149 | INFO | [91/99] DIA: Already up to date
+2026-12-14 19:58:50,219 | INFO | [92/99] SNOW: Already up to date
+2026-12-14 19:58:50,235 | INFO | [93/99] PLTR: Already up to date
+2026-12-14 19:58:50,252 | INFO | [94/99] IWM: Already up to date
+2026-12-14 19:58:50,268 | INFO | [95/99] TSLA: Already up to date
+2026-12-14 19:58:50,285 | INFO | [96/99] VTI: Already up to date
+2026-12-14 19:58:50,303 | INFO | [97/99] COIN: Already up to date
+2026-12-14 19:58:50,423 | INFO | [98/99] SHOP: Already up to date
+2026-12-14 19:58:50,583 | INFO | [99/99] RIVN: Already up to date
+2026-12-14 19:58:50,584 | INFO | Pipeline complete — 99 success | 0 failed | 0 total duplicates removed
+2026-12-14 19:58:50,586 | INFO | Summary saved to data/earliest_dates_summary.csv
+2026-12-14 19:58:50,587 | INFO | Latest snapshot summary saved to data/latest.json (99 tickers)
+2026-12-14 19:58:50,636 | INFO | Recent-days summary saved to data/recent.json (99 tickers)
